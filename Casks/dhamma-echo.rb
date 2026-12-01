@@ -1,6 +1,6 @@
 cask "dhamma-echo" do
-  version "0.6.0"
-  sha256 "f907da52ba9becd0141e458b3d6fb9d802f64ed0bf0ce40fc961794066dbc5bb"
+  version "0.8.0"
+  sha256 "b85b8d733eedf808605bef183f4e060519c17414d2f753f1e0dd74c5a2bdab0b"
 
   url "https://github.com/AungMyoKyaw/dhamma-echo/releases/download/v#{version}/Dhamma.Echo_#{version}_aarch64.dmg"
   name "Dhamma Echo"
